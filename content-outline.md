@@ -18,10 +18,14 @@ How do practitioners decide which AI safeguards to put in place for youth, and w
 In this study, we explore how teams identify concerns, choose and evaluate safeguards, and navigate the role that legal requirements or other guidance may play in their work. Your experience can help illuminate how these decisions unfold in practice.
 
 ## 3. Take part
-### Who We Hope to Interview
-We hope to speak with practitioners who are **18 years of age or older** and have professional experience in online trust and safety, policy enforcement, or content moderation. We are interested in hearing about experiences related to AI safeguards for youth.
+### Who We’re Looking For
+We hope to speak with industry professionals who:
 
-[ADDITIONAL ELIGIBILITY CRITERIA TO BE CONFIRMED]
+- Are **18 years of age or older**.
+- Have professional experience in **online trust and safety, policy enforcement, or content moderation**.
+
+We are interested in hearing about experiences related to AI safeguards for youth.
+
 
 ## Interview Details
 
@@ -35,7 +39,9 @@ You may discuss current or previous work and describe products in broad terms. C
 A collaboration between researchers at the University of Washington and the University of Chicago.
 
 - [Yaman Yu](https://yaman-yu.github.io/)
+- UW: Dr. Yaman Yu and Mengqi Shi [PHOTOS TO BE ADDED]
 - [UChicago AIR Lab](https://airlab.cs.uchicago.edu/)
+- UChicago: Dr. Marshini Chetty, Jake Chanenson, and Amy Zhao [PHOTOS TO BE ADDED]
 
 ## 5. Past Research in Security and Privacy
 
