@@ -5,7 +5,7 @@
 
 How do decisions about youth AI safeguards take shape in practice? We are researchers from the [University of Washington](https://www.washington.edu/) and the [University of Chicago](https://www.uchicago.edu/), and we invite practitioners to share the experiences and decisions behind their work.
 
-**Study at a glance:** Practitioners working on AI products and youth safeguards [ELIGIBILITY TO BE CONFIRMED] · Online · Approximately 45 minutes · Compensation [TO BE CONFIRMED].
+**Study at a glance:** Adults 18 or older with professional experience in online trust and safety, policy enforcement, or content moderation · Online · Approximately 45 minutes · Compensation [TO BE CONFIRMED].
 
 **Take part in the study** — [INTEREST FORM OR SCHEDULING LINK TO BE ADDED]
 
@@ -19,9 +19,9 @@ In this study, we explore how teams identify concerns, choose and evaluate safeg
 
 ## 3. Take part
 ### Who We Hope to Interview
-We hope to speak with practitioners whose work involves AI products and decisions about safeguards for youth.
+We hope to speak with practitioners who are **18 years of age or older** and have professional experience in online trust and safety, policy enforcement, or content moderation. We are interested in hearing about experiences related to AI safeguards for youth.
 
-[PRACTITIONER ROLES AND ELIGIBILITY CRITERIA TO BE CONFIRMED]
+[ADDITIONAL ELIGIBILITY CRITERIA TO BE CONFIRMED]
 
 ## Interview Details
 
